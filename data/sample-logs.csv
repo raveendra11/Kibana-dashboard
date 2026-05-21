@@ -1,0 +1,9 @@
+@timestamp,level,service,response_time_ms,status_code,message
+2026-05-21T14:30:00Z,INFO,api-gateway,120,200,GET /health
+2026-05-21T14:31:10Z,WARN,auth-service,560,401,POST /login invalid credentials
+2026-05-21T14:32:44Z,INFO,orders,230,201,POST /orders created
+2026-05-21T14:33:05Z,ERROR,orders,980,500,POST /orders failed
+2026-05-21T14:34:22Z,INFO,inventory,140,200,GET /inventory
+2026-05-21T14:35:48Z,INFO,api-gateway,110,200,GET /metrics
+2026-05-21T14:36:12Z,ERROR,auth-service,720,503,POST /token upstream error
+2026-05-21T14:37:55Z,INFO,billing,310,200,POST /charge success
